@@ -22,3 +22,5 @@ Thumbs.db
 # Outputs (generated artifacts)
 outputs/**
 !outputs/.gitkeep
+# Private interview preparation (local study only, not for public repo)
+_private_interview_prep/
